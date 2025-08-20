@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "dev":"npm run start",
     "start": "react-scripts start --silent",
     "build": "react-scripts build --silent",
     "test": "react-scripts test",
